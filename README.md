@@ -485,3 +485,7 @@ Bu depo statik bir kütüphane değil, canlı bir tefekkür havuzudur.
 **Okumak veri almaktır; yazmak ve analiz etmek ise modeli eğitmektir.**
 
 *Kendi hakikatini arayan ve nehir kıyısında durup dinlemeye cesaret edenlere...* 🍃
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
